@@ -36,4 +36,4 @@ https://github.com/abalderas/amw
 ![Main Window](https://abalderico.files.wordpress.com/2020/12/amw_assess.png)
 ![List of revisions](https://abalderico.files.wordpress.com/2020/12/amw_revisions.png)
 ![List of evaluation criteria](https://abalderico.files.wordpress.com/2020/12/amw_criteria.png)
-[Assessment information and replies](https://abalderico.files.wordpress.com/2020/12/amw_detail.png)
+![Assessment information and replies](https://abalderico.files.wordpress.com/2020/12/amw_detail.png)
